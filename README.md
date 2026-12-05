@@ -1,10 +1,6 @@
 # Jianlong Chen
 
-Personal homepage and notes. Software engineer in Darwin.
+This site has moved to **https://jianlongchen.com**.
 
-## Visit
-
-https://jeremy0730.github.io/
-
-
-GitHub Pages serves the files in this repository from the `main` branch, root folder.
+The pages here only redirect: the homepage goes to the new homepage, and each
+note under `writing/` goes to the same note under `https://jianlongchen.com/notes/`.
